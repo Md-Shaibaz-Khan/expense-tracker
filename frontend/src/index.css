@@ -21,6 +21,6 @@ thead tr{background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff}
 th,td{padding:12px;text-align:left;border-bottom:1px solid #f1f5f9}
 .spacer{flex:1}
     /* Set first column to 150px, others auto */
-    .table-wrap th:first-child, .table-wrap td:first-child { width: 130px; min-width: 130px; max-width: 130px; }
+    .table-wrap th:first-child, .table-wrap td:first-child { width: 135px; min-width: 130px; max-width: 130px; }
 @media (max-width:900px){ .kpis{grid-template-columns:1fr 1fr} .field input,.field select{min-width:120px}}
 @media (max-width:600px){ .kpis{grid-template-columns:1fr} .title{padding-bottom:0}}
